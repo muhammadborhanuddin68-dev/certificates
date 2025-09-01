@@ -1,1 +1,3 @@
-Oh shit not good.
+This is my 1st repo..
+
+This is my feature-branch update
