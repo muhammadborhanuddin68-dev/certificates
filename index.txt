@@ -1,4 +1,4 @@
 Hello Git, edited on MASTER branch.
 
 
-This is my feature-branch update
+Hello Git, edited on FEATURE branch.
