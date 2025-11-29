@@ -1,5 +1,11 @@
+<<<<<<< HEAD
 
 Hello my name is Borhan --> this is from master
 
 hello this is borhan too --> this time from new branch
 
+=======
+Hello my name is Borhan --> this is from master
+
+hello this is borhan too --> this time from new branch
+>>>>>>> new-branch
